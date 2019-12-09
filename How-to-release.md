@@ -6,7 +6,7 @@ $ git push --follow-tags
 $ mvn release:perform
 ```
 
-Note: This should also deploy the packages to Github.
+Note: This doesn't seem to deploy the package to Github.
 
 # Github
 
