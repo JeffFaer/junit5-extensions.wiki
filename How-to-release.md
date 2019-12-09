@@ -2,7 +2,7 @@
 
 ```sh
 $ mvn release:prepare
-$ git push --tags
+$ git push --follow-tags
 $ mvn release:perform
 ```
 
@@ -11,7 +11,6 @@ Note: This should also deploy the packages to Github.
 # Github
 
 ```sh
-$ mvn -P release,github clean deploy
+$ git checkout junit5-extensions-${VERSION:?}
+$ mvn -P release,github -Dmaven.wagon.http.pool=false clean deploy
 ```
-
-Might need `-Dmaven.wagon.http.pool=false`
